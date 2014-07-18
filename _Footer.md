@@ -1,0 +1,1 @@
+Java Inline Test Framework, Copyright (c) 2014 Grzegorz Kochański
