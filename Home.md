@@ -6,4 +6,4 @@ The test data are placed just in your source code you want to test, as java anno
 
 Testing was never so easy..
 
-1. [[Basic Configuration]]
+1. [[Maven Project Configuration]]
