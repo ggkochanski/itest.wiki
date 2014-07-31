@@ -27,7 +27,6 @@ Testing was never so easy..
         return array.length + list.size() + map.size();
     }
 
-Motto:
 > Understanding the scope of source code change at early stage is a key of effective product quality management.
 
 1. [[Maven Project Configuration]]
