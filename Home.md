@@ -1,7 +1,7 @@
 # Java Inline Test Framework
 
-Java Inline Test Framework is designed to unit testing by data (without code).
-Oriented on re-usage of test data definitions. Applicable for shallow or deep tests.
+Java Inline Test Framework is designed to unit testing by data (without additional source code).
+Oriented on re-usage of test data definitions. Applicable for shallow (dynamic proxies) or deep (selected implementations) tests.
 You define tests by composing initial data and expected result data.
 
 Testing was never so easy..
@@ -27,5 +27,7 @@ Testing was never so easy..
         return array.length + list.size() + map.size();
     }
 
+Motto:
+> Understanding the scope of source code change at early stage is a key of effective product quality management.
 
 1. [[Maven Project Configuration]]
