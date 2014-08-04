@@ -30,3 +30,4 @@ Testing was never so easy..
 > Understanding the scope of source code change at early stage is a key of effective product quality management.
 
 1. [[Maven Project Configuration]]
+2. [[Execute ITest in JUnit]]
