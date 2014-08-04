@@ -23,7 +23,7 @@ e.g. if you want to inject someValue to someProperty in tested object you would 
 
         @ITests(@ITest(init="T:{someProperty:somevalue}"))
         void someMethod(){...
-if you want to verify object's someProperty has someValue assigned after the [@ITest](../blob/master/itest-annotation/src/main/java/org/itest/annotation/ITest.java) execution, you define it in _verify_ parameter (syntax is the same):
+if you want to verify object's someProperty has someValue assigned after the [@ITest](../blob/master/itest-annotation/src/main/java/org/itest/annotation/ITest.java) execution, you describe it in _verify_ definition (syntax is the same):
 
 
         @ITests(@ITest(verify="T:{someProperty:somevalue}"))
