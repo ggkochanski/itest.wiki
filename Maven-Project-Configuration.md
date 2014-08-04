@@ -1,16 +1,33 @@
-1. Download _itest_ project : <code>$ git clone https://github.com/ggkochanski/itest.git</code>
-2. Install _itest_ project in your maven repository. `$ cd itest; mvn install`
-3. Edit your project **pom.xml** adding two dependencies:
+# Edit your project **pom.xml**:
+* add compile itest-annotation dependency:
 
 		<dependency>
 			<groupId>org.itest</groupId>
 			<artifactId>itest-annotation</artifactId>
-			<version>1.0.0-SNAPSHOT</version>
+			<version>1.1.0</version>
 		</dependency>
+
+* add test itest-engine dependency:
+
 		<dependency>
 			<groupId>org.itest</groupId>
-			<artifactId>itest-executor</artifactId>
-			<version>1.0.0-SNAPSHOT</version>
+			<artifactId>itest-engine</artifactId>
+			<version>1.1.0</version>
 			<scope>test</scope>
 		</dependency>
+
+* add sonatype repository to repositories section:
+
+		<repository>
+			<id>sonatype-releases</id>
+			<url>https://oss.sonatype.org/content/repositories/releases/</url>
+			<releases>
+				<enabled>true</enabled>
+				<updatePolicy>never</updatePolicy>
+				<checksumPolicy>fail</checksumPolicy>
+			</releases>
+			<snapshots>
+				<enabled>false</enabled>
+			</snapshots>
+		</repository>
 
