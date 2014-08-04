@@ -1,5 +1,5 @@
 ## [ITest Examples](../tree/master/itest-engine/src/test/java/org/itest/test)
-### [SimpleExample.java](../blob/master/itest-engine/src/test/java/org/itest/test/example1/SimpleExample.java)
+### [Simple Example](../blob/master/itest-engine/src/test/java/org/itest/test/example1/SimpleExample.java)
 * Basic construction:
 
         @ITests(@ITest(init = "A:[3,16]", verify = "R:19"))
@@ -41,7 +41,7 @@ For recursive or argument validating constructors you can extend [ITestDeclarati
  * use 1 defintion as String, use 22 definition as String, use 333 definition as String and inserts them to _ArrayList_
  * executes method and verify the method results equals 3.
 
-### [InterfaceExample.java](../blob/master/itest-engine/src/test/java/org/itest/test/example2/InterfaceExample.java)
+### [Interface Example](../blob/master/itest-engine/src/test/java/org/itest/test/example2/InterfaceExample.java)
 
             @ITestFieldClass(MyInterfaceImpl.class)
             private MyInterface<Date> myInterface;
