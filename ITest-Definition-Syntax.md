@@ -1,4 +1,4 @@
-# ITest Definition Syntax is based on annotations, 
+# ITest Definition Syntax is based on annotations
 
 e.g.
 
@@ -18,25 +18,26 @@ e.g.
 # Data Definition Syntax
 Test data definition consists any of **T** (Tested Object), **A** (Method Arguments) and **R** (Method result) definitions. 
 * **T** (this) - Tested Object, object on which tests will be executed
-e.g. if you want to inject someValue to someProperty in tested object you would make definition:
+e.g. if you want to inject someValue to someProperty in tested object you would make such definition:
 
-      @ITests(@ITest(init="T:{someProperty:somevalue}"))
-      void someMethod(){...
 
-if you want to verify object's someProperty has someValue assigned after the ITest execution, you define it in _verify_ definition (syntax is the same):
+        @ITests(@ITest(init="T:{someProperty:somevalue}"))
+        void someMethod(){...
+if you want to verify object's someProperty has someValue assigned after the [@ITest](../blob/master/itest-annotation/src/main/java/org/itest/annotation/ITest.java) execution, you define it in _verify_ parameter (syntax is the same):
 
-      @ITests(@ITest(verify="T:{someProperty:somevalue}"))
-      void someMethod(){...
+
+        @ITests(@ITest(verify="T:{someProperty:somevalue}"))
+        void someMethod(){...
 
 
 * **A** (Method Arguments) - Method Arguments are provided as an array, e.g.:
 
-      @ITests(@ITest(init="A:[0,bbb]"))
-      void someMethod(int a,String b){...
+        @ITests(@ITest(init="A:[0,bbb]"))
+        void someMethod(int a,String b){...
 
 
 * **R** (Method Result) - Method Result Object, used in _verify_ definition only.
 
 # Reference Data Definition:
 
-It is good practice to have one [@ITest](../blob/master/itest-annotation/src/main/java/org/itest/annotation/ITest.java) named, without _verify_ specified, used as reference for other test definitions. [Re Use Initial Data Example](https://github.com/ggkochanski/itest/blob/master/itest-engine/src/test/java/org/itest/test/example4/CollectionsExample.java#L42-L44) 
+It is good practice to have one [@ITest](../blob/master/itest-annotation/src/main/java/org/itest/annotation/ITest.java) named, without _verify_ specified, used as a reference for other test definitions. [Reuse of Initial Data Example](https://github.com/ggkochanski/itest/blob/master/itest-engine/src/test/java/org/itest/test/example4/CollectionsExample.java#L42-L44).
