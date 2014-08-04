@@ -4,5 +4,5 @@
 2. [[Execute ITest in JUnit]]
 3. [[ITest Definition Syntax]]
 4. [[ITest Examples]]
- * [[example1 - Simple Example|ITest Examples#Simple Example]]
- * [[example2 - Interface Usage Example|ITest Examples#Interface Example]]
+ * [[example1 - Simple Example|ITest Examples#simple-example]]
+ * [[example2 - Interface Usage Example|ITest Examples#interface-example]]
