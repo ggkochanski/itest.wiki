@@ -40,3 +40,23 @@ For recursive or argument validating constructors you can extend [ITestDeclarati
  * assign [1,22,33] to _e.x_ field, type of this variable is List<String>, when List is not initialized _new ArrayList()_ is used.
  * use 1 defintion as String, use 22 definition as String, use 333 definition as String and inserts them to _ArrayList_
  * executes method and verify the method results equals 3.
+
+### [InterfaceExample.java](../blob/master/itest-engine/src/test/java/org/itest/test/example2/InterfaceExample.java)
+
+            @ITestFieldClass(MyInterfaceImpl.class)
+            private MyInterface<Date> myInterface;
+        
+            @ITests({
+                    @ITest(name = "dynamic interface", init = "T:{myInterface:{myInterfaceAction(*):1000}},A:[0]", verify = "R:'Thu Jan 01 01:00:01 CET 1970'"),
+                    @ITest(name = "interface specific impl", init = "T:{myInterface:{class:org.itest.test.example2.MyInterfaceImpl2}},A:[1000]", verify = "R:'Thu Jan 01 00:59:59 CET 1970'"),
+                    @ITest(name = "interface default impl", init = "A:[1000]", verify = "R:'Thu Jan 01 01:00:01 CET 1970'") })
+            public String testMethod(Date a) {
+                return myInterface.myInterfaceAction(a).toString();
+            }
+ There are three ways of using interfaces:
+ * dynamic interface, mock - definition: myInterface:{myInterfaceAction(\*):1000}. _\*_ means any method with given name, but you can specify accurate argument classes. As a value of myInterface field the dynamic proxy will be created, which returns _new java.util.Date(1000l)_. Regardless of _testMethod_ argument (in this example _new Date(0)_) 'Thu Jan 01 01:00:01 CET 1970' String is returned.
+ * specified implementation - definition: myInterface:{class:org.itest.test.example2.MyInterfaceImpl2}. When object of definied _class_ is created other fields may be assigned. [MyInterfaceImpl2](../blob/master/itest-engine/src/test/java/org/itest/test/example2/MyInterfaceImpl2.java) inverses the time (_return new Date( -t.getTime());_). For given method argument (1000 milis), 'Thu Jan 01 00:59:59 CET 1970' is returned.
+ * default implementation - when **ITest** does not define interface field implementation, _@ITestFieldClass_ definition is used, in our example [MyInterfaceImpl](../blob/master/itest-engine/src/test/java/org/itest/test/example2/MyInterfaceImpl.java). It reduces init test data preparation effort.
+
+
+**Note: For abstract classes you can not use dynamic proxy.** You have to provide implementation class, by **ITest** _class_ property definition, or by _@ITestFieldClass_ annotation.
