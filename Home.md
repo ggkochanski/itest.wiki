@@ -5,3 +5,4 @@
 3. [[ITest Definition Syntax]]
 4. [[ITest Examples]]
  * [[example1 - Simple Example|ITest Examples#Simple Example]]
+ * [[example2 - Interface Usage Example|ITest Examples#Interface Example]]
