@@ -79,9 +79,9 @@ For recursive or argument validating constructors you can extend [ITestDeclarati
                 }
                 return res;
             }
- # Test name is _t1_, it defines _this.s_ property, argument and expected method return value. When verify is not specified test is not executed, but initial data may be used as a reference.
- # Second **ITest** uses _t1_ test definition, but overrides argument definition with _b_ value, expected result is _2_.
- # Third **ITest** uses _t1_ test definition, but overrides _this.s_ property, method execution expected result is _3_.
+ #. Test name is _t1_, it defines _this.s_ property, argument and expected method return value. When verify is not specified test is not executed, but initial data may be used as a reference.
+ #. Second **ITest** uses _t1_ test definition, but overrides argument definition with _b_ value, expected result is _2_.
+ #. Third **ITest** uses _t1_ test definition, but overrides _this.s_ property, method execution expected result is _3_.
 
  [MyEntity.itest](../blob/master/itest-engine/src/test/resources/org/itest/test/example5/MyEntity.itest)
 
