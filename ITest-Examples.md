@@ -64,12 +64,25 @@ For recursive or argument validating constructors you can extend [ITestDeclarati
 ### [Reuse Test Data Example](../blob/master/itest-engine/src/test/java/org/itest/test/example4/ReuseTestDataExample.java)
  [ReuseTestDataExample.java](../blob/master/itest-engine/src/test/java/org/itest/test/example3/ReuseTestDataExample.java)
 
+            private String s;
+
             @ITests({
-                    @ITest(initRef = @ITestRef(useClass = MyEntity.class, use = "empty", assign = "T:myEntityProvider:get(java.lang.Long)=T"), verify = "R:{id:null}"),
-                    @ITest(initRef = @ITestRef(useClass = MyEntity.class, use = "example1", assign = "T:myEntityProvider:get(*)=T"), verify = "R:{id:0,value:example}") })
-            public MyEntity getMyEntity(Long id) {
-                return myEntityProvider.get(id);
+                    @ITest(name = "t1", init = "T:{s:abcdbcdcdd},A:[a]", verify = "R:1"), //
+                    @ITest(initRef = @ITestRef(use = "t1"), init = "A:[b]", verify = "R:2"),
+                    @ITest(initRef = @ITestRef(use = "t1"), init = "T:{s:aaa}", verify = "R:3") })
+            public int countChar(char c) {
+                int res = 0;
+                for (int i = 0; i < s.length(); i++) {
+                    if ( c == s.charAt(i) ) {
+                        res++;
+                    }
+                }
+                return res;
             }
+ # Test name is _t1_, it defines _this.s_ property, argument and expected method return value. When verify is not specified test is not executed, but initial data may be used as a reference.
+ # Second **ITest** uses _t1_ test definition, but overrides argument definition with _b_ value, expected result is _2_.
+ # Third **ITest** uses _t1_ test definition, but overrides _this.s_ property, method execution expected result is _3_.
+
  [MyEntity.itest](../blob/master/itest-engine/src/test/resources/org/itest/test/example5/MyEntity.itest)
 
 			empty:{
