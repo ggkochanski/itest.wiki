@@ -62,7 +62,7 @@ For recursive or argument validating constructors you can extend [ITestDeclarati
 **Note: For abstract classes you can not use dynamic proxy.** You have to provide implementation class, by **ITest** _class_ property definition, or by _@ITestFieldClass_ annotation.
 
 ### [Reuse Test Data Example](../blob/master/itest-engine/src/test/java/org/itest/test/example4/ReuseTestDataExample.java)
- [ReuseTestDataExample.java](../blob/master/itest-engine/src/test/java/org/itest/test/example4/ReuseTestDataExample.java)
+ [ReuseTestDataExample.java](../blob/master/itest-engine/src/test/java/org/itest/test/example3/ReuseTestDataExample.java)
 
             @ITests({
                     @ITest(initRef = @ITestRef(useClass = MyEntity.class, use = "empty", assign = "T:myEntityProvider:get(java.lang.Long)=T"), verify = "R:{id:null}"),
