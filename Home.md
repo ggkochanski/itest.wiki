@@ -6,7 +6,7 @@
 4. [[ITest Examples]]
  * [[example1 - Simple|ITest Examples#simple-example]]
  * [[example2 - Interface Usage|ITest Examples#interface-example]]
- * [[example3 - Reuse Test Data|ITest Examples#reuse-data-example]]
+ * [[example3 - Reuse Test Data|ITest Examples#reuse-test-data-example]]
  * [[example4 - Collection|ITest Examples#collecion-example]]
  * [[example5 - Data Provider|ITest Examples#data-provider-example]]
  * [[example6 - Custom Object Converter|ITest Examples#custom-object-converter-example]]
