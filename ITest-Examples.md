@@ -85,6 +85,12 @@ For recursive or argument validating constructors you can extend [ITestDeclarati
 
 ### [Collection Example](../blob/master/itest-engine/src/test/java/org/itest/test/example4/CollectionsExample.java)
 
+ * Array and Collection is defined by json array: **[]**
+ * Map is defined as an array of {key:,value:} objects. Key object definition is proceeded in the same way like any other object.
+
+ * Currently **ITest** uses met implementations of collections - e.g. when defined in default constructor (_clear()_ method is called before inserting elements) - otherwise: ArrayList, HashSet and HashMap is used.
+
+ _TODO:_ Composite collection without index specified - add at the end action #8
 ### [Data Provider Example](../blob/master/itest-engine/src/test/java/org/itest/test/example5/DataProviderExample.java)
 
  [MyEntity.itest](../blob/master/itest-engine/src/test/resources/org/itest/test/example5/MyEntity.itest)
