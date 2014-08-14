@@ -83,6 +83,10 @@ For recursive or argument validating constructors you can extend [ITestDeclarati
  * Second **ITest** uses _t1_ test definition, but overrides argument definition with _b_ value, expected result is _2_.
  * Third **ITest** uses _t1_ test definition, but overrides _this.s_ property, method execution expected result is _3_.
 
+### [Collection Example](../blob/master/itest-engine/src/test/java/org/itest/test/example4/CollectionsExample.java)
+
+### [Data Provider Example](../blob/master/itest-engine/src/test/java/org/itest/test/example5/DataProviderExample.java)
+
  [MyEntity.itest](../blob/master/itest-engine/src/test/resources/org/itest/test/example5/MyEntity.itest)
 
 			empty:{
