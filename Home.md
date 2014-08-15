@@ -32,3 +32,7 @@ Currently there are two implementations/policies available: [ITestDeclarativeObj
                     protected Object newInstance(Class<?> clazz, ITestContext iTestContext, Type... typeActualArguments) {
 
  
+### Future, plans and expectations....
+* Multilayer test execution: Code structure, test spring context, production spring context, web layer, etc.
+ * You are using the same data definitions in every layer,
+ * Layer approach differences are independent of data (or nearly independent), you have to create Layer Adapter mechanism, which gives you access to selected data transmission protocol.
