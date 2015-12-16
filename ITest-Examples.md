@@ -93,7 +93,7 @@ For recursive or argument validating constructors you can extend [ITestDeclarati
  _TODO:_ Composite collection without index specified - add at the end action #8
 ### [Data Provider Example](../blob/master/itest-engine/src/test/java/org/itest/test/example5/DataProviderExample.java)
 
- [MyEntity.itest](../blob/master/itest-engine/src/test/resources/org/itest/test/example5/MyEntity.itest)
+ [MyEntity.itest](../blob/master/itest-engine/src/test/resources/org/itest/test/example5/MyEntity.itest.json)
 
 			empty:{
 				id:null
